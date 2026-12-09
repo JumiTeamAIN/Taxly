@@ -1,11 +1,17 @@
-<div align="center">
+# Taxly | Multi-job tax withholding
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Taxly is an independent Team AIN financial wellness product designed to help people working multiple jobs understand and estimate federal income tax withholding across their combined earnings.
 
-  <h1>Built with AI Studio</h2>
+## Why it exists
+The project began with a recurring problem observed in HR operations: employees with multiple jobs sometimes face unexpected tax balances because withholding at each employer may not adequately reflect combined income.
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+## Product approach
+- Help users assess withholding needs across multiple jobs.
+- Make the relationship between combined earnings and withholding easier to understand.
+- Support an informed review of payroll withholding choices.
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Portfolio contribution
+Problem discovery, product definition, AI-assisted development and commercialization, led by Robert Jumalon through Team AIN.
 
-</div>
+## Status and limitations
+Commercialized as an independent product; current service availability, calculation accuracy and adoption metrics have not been independently verified. Estimates are educational and are not a substitute for professional tax advice or the [IRS Tax Withholding Estimator](https://www.irs.gov/individuals/tax-withholding-estimator).
