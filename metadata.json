@@ -1,0 +1,11 @@
+{
+  "name": "Taxly - Your Withholding Assistant",
+  "description": "An AI-powered conversational tool to help multi-job earners avoid tax surprises by estimating mid-year withholding needs.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
